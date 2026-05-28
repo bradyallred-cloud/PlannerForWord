@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Planner Capture</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="taskpane.css"/>
+</head>
+<body>
+  <h2>Planner Capture</h2>
+  <p>Create a Planner task from the current document or selected text.</p>
+
+  <label for="title">Task title</label>
+  <input type="text" id="title" placeholder="Task title"/>
+
+  <label for="plan">Plan</label>
+  <select id="plan"><option value="">Select a plan</option></select>
+
+  <label for="bucket">Bucket</label>
+  <select id="bucket"><option value="">Select a bucket</option></select>
+
+  <label>Labels</label>
+  <div id="labelsDropdown">
+    <button type="button" id="labelsToggle">Select labels</button>
+    <div id="labelsMenu">
+      <label><input type="checkbox" value="Pink"/> Pink</label>
+      <label><input type="checkbox" value="Recordings"/> Recordings</label>
+      <label><input type="checkbox" value="Trainings"/> Trainings</label>
+      <label><input type="checkbox" value="Green"/> Green</label>
+      <label><input type="checkbox" value="Instruction Guides"/> Instruction Guides</label>
+      <label><input type="checkbox" value="Purple"/> Purple</label>
+      <label><input type="checkbox" value="Bronze"/> Bronze</label>
+      <label><input type="checkbox" value="Lime"/> Lime</label>
+      <label><input type="checkbox" value="Aqua"/> Aqua</label>
+      <label><input type="checkbox" value="Gray"/> Gray</label>
+      <label><input type="checkbox" value="Silver"/> Silver</label>
+      <label><input type="checkbox" value="Brown"/> Brown</label>
+      <label><input type="checkbox" value="Check in"/> Check in</label>
+      <label><input type="checkbox" value="Process Improvement"/> Process Improvement</label>
+      <label><input type="checkbox" value="Peach"/> Peach</label>
+      <label><input type="checkbox" value="Marigold"/> Marigold</label>
+      <label><input type="checkbox" value="Light green"/> Light green</label>
+      <label><input type="checkbox" value="Comprac"/> Comprac</label>
+      <label><input type="checkbox" value="OLT Conversion"/> OLT Conversion</label>
+      <label><input type="checkbox" value="Ideas"/> Ideas</label>
+      <label><input type="checkbox" value="Resource Conversion"/> Resource Conversion</label>
+      <label><input type="checkbox" value="Curriculum"/> Curriculum</label>
+      <label><input type="checkbox" value="Misc"/> Misc</label>
+      <label><input type="checkbox" value="On hold"/> On hold</label>
+      <label><input type="checkbox" value="Dark gray"/> Dark gray</label>
+    </div>
+  </div>
+  <div id="selectedLabels"></div>
+  <small>Bucket-matching labels are auto-selected when you choose a bucket.</small>
+
+  <label for="notes">Notes</label>
+  <textarea id="notes"></textarea>
+
+  <label for="startDate">Start date</label>
+  <input type="datetime-local" id="startDate"/>
+
+  <label for="dueDate">Due date</label>
+  <input type="datetime-local" id="dueDate"/>
+
+  <button id="createTask">Create Planner Task</button>
+  <p id="status"></p>
+
+  <script src="taskpane.js"></script>
+</body>
+</html>
